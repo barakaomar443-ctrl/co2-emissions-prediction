@@ -1,20 +1,17 @@
-"""
-Streamlit App - CO2 Emissions Prediction
-Bonus: Interactive UI using the trained ML model
-Run with: streamlit run app.py
-"""
 import streamlit as st
 import pandas as pd
 import numpy as np
 import joblib
+import os
 
 st.set_page_config(page_title="CO2 Emissions Predictor", page_icon="🌍", layout="centered")
 
-import os
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+model_path = os.path.join(BASE_DIR, 'model.pkl')
+features_path = os.path.join(BASE_DIR, 'feature_names.pkl')
 
-model_path = os.path.join(os.path.dirname(__file__), 'model.pkl')
 model = joblib.load(model_path)
-features = joblib.load('feature_names.pkl')
+features = joblib.load(features_path)
 
 st.title("🌍 CO2 Emissions Predictor")
 st.markdown("""
