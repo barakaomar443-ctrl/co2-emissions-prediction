@@ -135,7 +135,7 @@ Open `http://localhost:8501`, enter a country's indicators in the sidebar, and c
 
 ## 👤 Author
 
-**Omar** — Data Analyst, [Information Technology Institute (ITI)](https://iti.gov.eg/), Data Science Track
+**Omar Baraka** — Data Analyst, [Information Technology Institute (ITI)](https://iti.gov.eg/), Data Science Track
 
 ---
 
