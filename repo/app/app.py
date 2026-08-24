@@ -10,7 +10,10 @@ import joblib
 
 st.set_page_config(page_title="CO2 Emissions Predictor", page_icon="🌍", layout="centered")
 
-model = joblib.load('model.pkl')
+import os
+
+model_path = os.path.join(os.path.dirname(__file__), 'model.pkl')
+model = joblib.load(model_path)
 features = joblib.load('feature_names.pkl')
 
 st.title("🌍 CO2 Emissions Predictor")
